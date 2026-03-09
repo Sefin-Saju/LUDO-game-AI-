@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>
+        <%= title %>
+    </title>
+    <link rel="stylesheet" href="/style.css">
+</head>
+
+<body>
+    <div class="game-container">
+        <header>
+            <h1>Ludo Live</h1>
+            <div id="status">Turn: Red</div>
+            <button id="restart-button" class="btn btn-small">Restart Game</button>
+        </header>
+
+        <div class="board-container">
+            <div id="board" class="board">
+                <!-- 15x15 grid will be generated here -->
+            </div>
+        </div>
+
+        <div class="controls">
+            <div class="dice-container">
+                <div id="dice" class="dice">⚀</div>
+                <button id="roll-button" class="btn">Roll Dice</button>
+            </div>
+            <div id="messages" class="messages"></div>
+        </div>
+    </div>
+
+    <!-- Include Socket.io -->
+    <script src="/socket.io/socket.io.js"></script>
+    <script src="/script.js"></script>
+</body>
+
+</html>
